@@ -11,10 +11,12 @@ write_deseq_results(result_all, sets, samples, file = "DESeq.xlsx")
 
 \item{sets}{table with set intersections, optional}
 
+\item{samples}{Optional sample metadata for the Samples worksheet.}
+
 \item{file}{file name}
 }
 \value{
-A tibble
+The Excel workbook written to \code{file}.
 }
 \description{
 Write DESeq result files to an Excel file.

@@ -26,7 +26,7 @@ plot_vargenes <- function(x, column, n = 20, barwidth=NULL, first=FALSE, ...){
       x <- as_matrix( x[,-1])
    }
    ## match violin plot colors
-   clrs <- c(scales:::hue_pal()(ncol(x) -1), "#CCCCCC")
+   clrs <- c(scales::hue_pal()(ncol(x) -1), "#CCCCCC")
    x <- as.data.frame(x)
    colNames <- colnames(x)
    n1 <- order(x[[column]], decreasing=TRUE)

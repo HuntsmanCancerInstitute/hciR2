@@ -6,17 +6,36 @@ Maintainer: Chris Stubben <chris.stubben@hci.utah.edu>
 Depends:
     hciR
 Imports:
-    IRanges,
-    GenomicRanges,
-    GenomicFeatures,
+    Biobase,
+    cowplot,
+    dendsort,
     dplyr,
+    forcats,
+    GenomicFeatures,
+    GenomicRanges,
     ggplot2,
+    IRanges,
     magrittr,
+    methods,
     openxlsx,
+    pheatmap,
+    purrr,
+    RColorBrewer,
     readr,
+    readxl,
+    S4Vectors,
+    scales,
+    stringr,
     SummarizedExperiment,
     tibble,
     tidyr
+Suggests:
+    ComplexHeatmap,
+    enrichR,
+    gage,
+    highcharter,
+    limma,
+    pathview
 License: GPL-3
 Encoding: UTF-8
 Description: This package contains additional functions for RNA-seq and other workflows.

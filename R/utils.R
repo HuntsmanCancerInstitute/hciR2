@@ -1,3 +1,6 @@
+#' @importFrom hciR as_matrix read_sample_files summary_deseq write_gsea_rnk
+NULL
+
 # fix Long reactome names
 cut_string <- function(x, length = 40){
    x <- trimws(x)

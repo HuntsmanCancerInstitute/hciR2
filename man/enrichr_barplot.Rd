@@ -15,7 +15,7 @@ enrichr_barplot(
 )
 }
 \arguments{
-\item{e1}{results from enrichr_all}
+\item{e1}{A single result tibble from \code{\link{enrichr_all}}.}
 
 \item{vs}{Contrast number or name, default 1}
 
@@ -25,26 +25,12 @@ enrichr_barplot(
 
 \item{wrap}{Wrap long string names, default 40}
 
-\item{xlab_bar}{xlab name}
+\item{xlab_bar}{Text appended to the count axis label.}
 
-\item{\dots}{additional options passed to pheatmap}
-
-\item{db}{List index or name, default 1}
-
-\item{plot}{plot type, cluster, tile or default bar}
-
-\item{top_n}{plot top sets in each contrast}
-
-\item{cluster_rows}{cluster rows}
-
-\item{exclude_row}{exclude rows}
-
-\item{exclude_col}{exclude columns}
-
-\item{set_first}{set as first}
+\item{\dots}{Reserved for future use.}
 }
 \value{
-plots
+A ggplot bar chart.
 }
 \description{
 Plot enrichr_all output
@@ -55,8 +41,7 @@ library(enrichR)
 setEnrichrSite("Enrichr")
 celldbs <- c("KEGG_2021_Human", "WikiPathways_2019_Human")
 e1 <- enrichr_all(res, celldbs)
-plot_enrichr(e1, 1,2)
-plot_enrichr(e1, 1,2, plot="cluster", fontsize_col=7)
+enrichr_barplot(e1[[1]], vs = 2)
 }
 }
 \author{

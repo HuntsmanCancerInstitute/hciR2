@@ -4,9 +4,10 @@
 #'
 #' @param result_all a list from \code{results_all}
 #' @param sets table with set intersections, optional
+#' @param samples Optional sample metadata for the Samples worksheet.
 #' @param file file name
 #'
-#' @return A tibble
+#' @return The Excel workbook written to \code{file}.
 #'
 #' @author Chris Stubben
 #'

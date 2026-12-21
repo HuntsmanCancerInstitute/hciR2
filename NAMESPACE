@@ -45,4 +45,10 @@ export(top_tibble_all)
 export(write_deseq_results)
 export(write_ipa)
 export(write_top)
+importFrom(hciR,
+  as_matrix,
+  read_sample_files,
+  summary_deseq,
+  write_gsea_rnk
+)
 importFrom(magrittr,"%>%")
